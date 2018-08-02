@@ -1,4 +1,4 @@
-### Token Signing
+# Token Signing
 
 When you want to transfer information between two endpoints, exits the danger that the information inside the token could be modified unintentionally. 
 
@@ -21,7 +21,9 @@ There are three different ways you can perform this within this library:
 
 ## Examples:
 
-# Signatures for a JWT.
+### Signatures for a JWT.
+
+This example has the only purpose to show what info is inside each field inside the signature in General JSON serialization.
 ```go
 j.Signatures = []jwt.Signature{
 		jwt.Signature{
