@@ -12,7 +12,7 @@ There are three different ways you can perform this within this library:
 * **Elliptic Curves P256, P384 and P521 with SHA-256/384/512:** This is also an asymmetric digital signature algorithm. The signer will choose a curve and generate a key pair. The procedure is similar to RSA: Sign with the private key and Verify with the public key. **The keys must be stored in ASN.1 DER format**.
 
 ## Workflow:
-1. Choose the way you want your tokens signed by creating an jws.Options. Include here the algorithm to be used, the key used to sign and the key used to verify and include additional information such as the kid to give hints of who has performed that signature on header.
+1. Choose the way you want your tokens signed by creating an jws.Options. Include here the algorithm to be used, the key used to sign and the key used to verify and include additional information, such as the 'kid' field, to give hints of who has performed that signature, on header.
 2. Create a JWT and populate the payload.
 3. Sign using the jws.Sign method parsing the JWT and the options you want to use.
 4. If you want to perform multiple signatures, Sign the JWT again using different options.
