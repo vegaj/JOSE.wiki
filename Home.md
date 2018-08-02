@@ -1,4 +1,4 @@
-# JSON Object Signature Encryption (JOSE).
+# JSON Object Signing and Encryption (JOSE).
 
 ## What is this?
 This is library
