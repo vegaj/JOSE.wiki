@@ -16,5 +16,5 @@ There are three different ways you can perform this within this library:
 2. Create a JWT and populate the payload.
 3. Sign using the jws.Sign method parsing the JWT and the options you want to use.
 4. If you want to perform multiple signatures, Sign the JWT again using different options.
-6. Choose a serialization for your token. If there is only one signature, you can choose between the compact serialization or the Flat JSON serialization. If there is one or more, you can always choose the General JSON serialization.
+6. Choose a serialization for your token. If there is only one signature, you can choose between the compact serialization or the Flat JSON serialization. If there is one or more, you can always choose the General JSON serialization. If the information is not critical at all, you can send the token unsigned.
 7. Transmit the serialization to the endpoint, store it as a cookie or in the client.
