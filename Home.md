@@ -1,4 +1,4 @@
-### JSON Object Signature Encryption / JWT (JSON Web Token)
+### JSON Object Signature Encryption / JWT (JSON Web Token) - In development.
 
 ## What is this?
 This is library
