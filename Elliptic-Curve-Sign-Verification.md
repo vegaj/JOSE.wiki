@@ -1,6 +1,6 @@
 # Elliptic Digital Signature
 
-In order to perform a digital signature using elliptic curves we must first choose one from the [catalog](https://github.com/vegaj/JOSE/wiki/Signing-the-token---Overview.#algorithms).
+In order to perform a digital signature using elliptic curves we must first choose one from the [catalog](https://github.com/vegaj/JOSE/wiki/Available-algorithms#algorithms).
 
 ## Generate key pairs
 The keys we will use can be generated using ecdsa library and stored in a safe location:
