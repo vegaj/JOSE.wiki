@@ -18,26 +18,3 @@ There are three different ways you can perform this within this library:
 4. If you want to perform multiple signatures, Sign the JWT again using different options.
 6. Choose a serialization for your token. If there is only one signature, you can choose between the compact serialization or the Flat JSON serialization. If there is one or more, you can always choose the General JSON serialization. If the information is not critical at all, you can send the token unsigned.
 7. Transmit the serialization to the endpoint, store it as a cookie or in the file system.
-
-## Examples:
-
-### Signatures for a JWT.
-
-This example has the only purpose to show what info is inside each field inside the signature in General JSON serialization.
-```go
-j.Signatures = []jwt.Signature{
-		jwt.Signature{
-			Header: map[string]interface{}{
-				"alg": "HS256",
-				"kid": "expeditor.com",
-			}, Protected: "this is the header below with a HS256 signature",
-			Signature: "this is the payload with a HS256 signature",
-		}, jwt.Signature{
-			Header: map[string]interface{}{
-				"alg": "EC521",
-				"kid": "somebody-you-can-trust",
-			},
-			Protected: "this is the header below with a EC521 signature",
-			Signature: "this is the payload with a EC521 signature",
-		},
-	}```
