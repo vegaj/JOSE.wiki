@@ -47,7 +47,7 @@ jws.Sign(token, opt2)
 //...
 ```
 
-##Verify
+## Verify
 If you must verify an incoming JWT, The procedure is quite similar. Alike in the sign step you didn't need to provide the PublicKey, here, you don't have to give a private key (which is obvious if someone has issued this JWT to you).
 The `jws.Verify(token, opt)` will look for the signature in the token which has the SignID that matches with opt. If there is only one signature, then the verification will be done using that one. In other situations the verification may fail.
 ```go
