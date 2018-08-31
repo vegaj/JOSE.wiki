@@ -1,6 +1,6 @@
 # Serialize your token.
 
-Once you have your jwt with the data you want to send and its signatures you can serialize it so you can transmit it to someone or store and be able to recover it back later.
+Once you have your jwt with the data you want to send and its signatures you can serialize it so you can transmit it to someone or store and be able to recover it back later. Since the JSON Web Encryption is not implemented at the moment, this section will be only applicable to JSON Web Signatures.
 
 There are three different ways to serialize your token:
 
@@ -19,4 +19,7 @@ such as
      dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk
 ```
 
-## JWS JSON serialization.
+## General JWS JSON serialization.
+If you have multiple signatures for a token, this serialization has the form of a regular JSON object. The object will contain these fields:
+* payload: as a nested JSON object.
+* Signatures: is a list of Signature objects.
