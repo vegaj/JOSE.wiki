@@ -22,4 +22,4 @@ such as
 ## General JWS JSON serialization.
 If you have multiple signatures for a token, this serialization has the form of a regular JSON object. The object will contain these fields:
 * payload: as a nested JSON object.
-* Signatures: is a list of Signature objects.
+* signatures: is a list of Signature objects.
