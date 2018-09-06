@@ -48,3 +48,14 @@ So this could be an example of a JSON serialization:
 ]
 }
 ```
+
+## Flattened Serialization:
+
+```
+{
+ "payload":"<payload contents>",
+ "protected":"<integrity-protected header contents>",
+ "header":<non-integrity-protected header contents>,
+ "signature":"<signature contents>"
+}
+```
