@@ -23,3 +23,8 @@ such as
 If you have multiple signatures for a token, this serialization has the form of a regular JSON object. The object will contain these fields:
 * payload: as a nested JSON object.
 * signatures: is a list of Signature objects.
+
+The signature objects are made by:
+* header: a dictionary that might contains elements described [here.](https://tools.ietf.org/html/rfc7515#section-4)
+* protected: using the same configuration described in header, this is the signature of it.
+* signature: The signature of the JOSE header and the payload with the configuration inside of header.
