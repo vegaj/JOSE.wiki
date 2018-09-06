@@ -49,8 +49,10 @@ So this could be an example of a JSON serialization:
 }
 ```
 
-## Flattened Serialization:
-
+## Flattened Serialization
+This follows the JSON version, but is optimized for a single signature.
+See [this](https://tools.ietf.org/html/rfc7515#section-7.2.2) for more details.
+Here is an example:
 ```
 {
  "payload":"<payload contents>",
