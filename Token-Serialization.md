@@ -30,7 +30,7 @@ The signature objects are made by:
 * signature: The signature of the JOSE header and the payload with the configuration inside of header.
 
 So this could be an example of a JSON serialization:
-```JSON
+```JS
 {
 "payload": "<url64-encoded-payload>",
 "header": "<url64-encoded-header>",
