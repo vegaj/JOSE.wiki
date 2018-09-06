@@ -28,3 +28,23 @@ The signature objects are made by:
 * header: a dictionary that might contains elements described [here.](https://tools.ietf.org/html/rfc7515#section-4)
 * protected: using the same configuration described in header, this is the signature of it.
 * signature: The signature of the JOSE header and the payload with the configuration inside of header.
+
+So this could be an example of a JSON serialization:
+```JSON
+{
+"payload": "<url64-encoded-payload>",
+"header": "<url64-encoded-header>",
+"signatures": [
+   {
+   "header": {"alg": "ES256", "kid":"es-signature-id"},
+   "protected" : "<url64-encoding-of-header>",
+   "signature": "<signature-of-payload-and-headers>"
+   },
+   {
+   "header": {"alg": "RS256", "kid":"rsa-signature-id"},
+   "protected" : "<url64-encoding-of-header>",
+   "signature": "<signature-of-payload-and-headers>"
+   }
+]
+}
+```
