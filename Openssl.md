@@ -14,7 +14,7 @@ The problem is that the extracting the Public Key within this way generates a PK
 
 So in order to do so, we can use a script that takes the private key generated before and creates two DER files, that matches with the given key and its associated public key both in ASN.1 PKCS#1 DER format.
 
-The script is called topkcs.sh and we will proceed like this:
+The script is called **topkcs.sh** and we will proceed like this:
 
 ```Bash
 #Assumming that key.pem is a valid ANS.1 PKCS#1 DER format
