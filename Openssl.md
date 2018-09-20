@@ -4,7 +4,7 @@ A very powerful tool in order to create the keys that you will be using for sign
 Both RSA and EC algorithms are asymmetric. That means that the key used to sign is different but related to the key used for the verification. Those keys are stored in different encodings: PEM and DER. But the one we will be using is the last one.
 
 ## Generate RSA keys.
-To create a RSA key with at least 2048 bits long. Keep in mind that the RSA key must be in [PKCS#1](https://tools.ietf.org/html/rfc3447) format.
+The minimum length for RSA private keys is 2048bits and are expected in [PKCS#1](https://tools.ietf.org/html/rfc3447) DER format.
 
 ```openssl genrsa -out key.pem 2048```
 
