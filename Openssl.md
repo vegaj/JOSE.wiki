@@ -1,12 +1,16 @@
+A very powerful tool in order to create the keys that you will be using for signing and verifying is [https:\\www.openssl.org](openssl). In this section you will find some commands that may do your life easier when working with this library alongside with openssl. 
+
 # Create Key Pairs
-## RSA
+Both RSA and EC algorithms are asymmetric. That means that the key used to sign is different but related to the key used for the verification. Those keys are stored in different encodings: PEM and DER. But the one we will be using is the last one.
+
+## Generate RSA keys.
 To create a RSA key with at least 2048 bits long
 ```openssl genrsa -out key.pem 2048```
 
 Then we extract the public key
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
-## Elliptic Curves
+## Generate EC keys.
 `openssl ecparam -list_curves` will display all the curve names available. Nevertheless, the standard makes use only of three of them wich are
 * **prime256v1** for P-256,
 * **secp384r1** for P-384 and
@@ -19,7 +23,7 @@ openssl ecparam -name <curve name> -noout -genkey -out key.der -outform DER
 openssl ec -pubout -in key.der -out pub.der -inform DER -outform DER
 ```
 
-## PEM to DER
+## Parse PEM keys to DER.
 The library uses DER encoded keys only, so if you have a key in PEM format, do this to parse it to DER:
 
 ```openssl asn1parse -in key.pem -out key.der -inform PEM```
