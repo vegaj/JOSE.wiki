@@ -8,7 +8,7 @@ The minimum length for RSA private keys is 2048 bits and are expected in [PKCS#1
 
 ```openssl genrsa -out key.pem 2048```
 
-The problem is that the extracting the Public Key within this way generates a PKIX Public Key instead of a PKCS#1 one that is required.
+The problem is that the extracting the Public Key within this way generates a PKIX Public Key instead of a PKCS#1 that is required.
 
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
