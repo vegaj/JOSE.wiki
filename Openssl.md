@@ -12,4 +12,8 @@ The library uses DER encoded keys only, so if you have a key in PEM format, do t
 ```openssl asn1parse -in key.pem -out key.der -inform PEM```
 
 ## Elliptic Curves
-`openssl list_curves` will display all the curves available. Nevertheless, the standard makes use only of three of them wich are **prime256v1** for P-256, **secp384r1** for P-384 and **secp521r1** for P-512 
+`openssl ecparam -list_curves` will display all the curves available. Nevertheless, the standard makes use only of three of them wich are **prime256v1** for P-256, **secp384r1** for P-384 and **secp521r1** for P-512
+
+```
+openssl ecparam -name <curve name> -noout -genkey -out key.der -outform DER
+```
