@@ -1,10 +1,9 @@
 ### Create Key Pairs
 ## RSA
 To create a RSA key with at least 2048 bits long
-
 ```openssl genrsa -out key.pem 2048```
-Then we extract the public key
 
+Then we extract the public key
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
 ## PEM to DER
