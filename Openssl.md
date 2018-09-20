@@ -15,7 +15,7 @@ The library uses DER encoded keys only, so if you have a key in PEM format, do t
 `openssl ecparam -list_curves` will display all the curve names available. Nevertheless, the standard makes use only of three of them wich are
 * **prime256v1** for P-256,
 * **secp384r1** for P-384 and
-* **secp521r1** for P-512
+* **secp521r1** for P-512.
 
 ```bash
 #Create a private key for the desired elliptic curve.
