@@ -1,12 +1,15 @@
 ### Create Key Pairs
 ## RSA
 To create a RSA key with at least 2048 bits long
+
 ```openssl genrsa -out key.pem 2048```
 Then we extract the public key
+
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
 ## PEM to DER
 The library uses DER encoded keys only, so if you have a key in PEM format, do this to parse it to DER:
+
 ```openssl asn1parse -in key.pem -out key.der -inform PEM```
 
 ## Elliptic Curves
