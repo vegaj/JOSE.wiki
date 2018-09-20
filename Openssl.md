@@ -12,9 +12,19 @@ The problem is that the extracting the Public Key within this way generates a PK
 
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
-So in order to do so you can use a script that takes the private key generated before and creates two DER files, that matches with the given key and its associated public key both in ASN.1 PKCS#1 DER format.
+So in order to do so, we can use a script that takes the private key generated before and creates two DER files, that matches with the given key and its associated public key both in ASN.1 PKCS#1 DER format.
 
 _Disclaimer: This makes use of openssl and openssh_
+
+The script is called topkcs.sh and we will proceed like this:
+
+```Bash
+#Assumming that key.pem is a valid ANS.1 PKCS#1 DER format
+./topkcs.sh key.pem
+```
+As a result, two new files will be created: key.der and keyPub.der
+
+**Warning**: The script will override any already existing `key.der` or `keyPub.der` files.
 
 ## Generate EC keys.
 `openssl ecparam -list_curves` will display all the curve names available. Nevertheless, the standard makes use only of three of them wich are
