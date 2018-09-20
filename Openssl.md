@@ -1,4 +1,4 @@
-### Create Key Pairs
+# Create Key Pairs
 ## RSA
 To create a RSA key with at least 2048 bits long
 ```openssl genrsa -out key.pem 2048```
