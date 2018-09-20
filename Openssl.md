@@ -1,4 +1,4 @@
-A very powerful tool in order to create the keys that you will be using for signing and verifying is [OpenSSL](https:\\www.openssl.org). In this section you will find some commands that may do your life easier when working with this library alongside with openssl. 
+A very powerful tool in order to create the keys that you will be using for signing and verifying is [OpenSSL](https:\\www.openssl.org). In this section you will find some commands that may do your life easier when working with this library alongside with openssl (_and eventually openssh_). 
 
 # Create Key Pairs
 Both RSA and EC algorithms are asymmetric. That means that the key used to sign is different but related to the key used for the verification. Those keys are stored in different encodings: PEM and DER. But the one we will be using is the last one.
@@ -13,8 +13,6 @@ The problem is that the extracting the Public Key within this way generates a PK
 ```openssl rsa -pubout -in key.pem -out pub.pem```
 
 So in order to do so, we can use a script that takes the private key generated before and creates two DER files, that matches with the given key and its associated public key both in ASN.1 PKCS#1 DER format.
-
-_Disclaimer: This makes use of openssl and openssh_
 
 The script is called topkcs.sh and we will proceed like this:
 
