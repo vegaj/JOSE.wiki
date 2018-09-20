@@ -5,6 +5,7 @@ Both RSA and EC algorithms are asymmetric. That means that the key used to sign 
 
 ## Generate RSA keys.
 To create a RSA key with at least 2048 bits long. Keep in mind that the RSA key must be in [PKCS#1](https://tools.ietf.org/html/rfc3447) format.
+
 ```openssl genrsa -out key.pem 2048```
 
 Then we extract the public key
