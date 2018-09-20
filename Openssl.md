@@ -4,12 +4,17 @@ A very powerful tool in order to create the keys that you will be using for sign
 Both RSA and EC algorithms are asymmetric. That means that the key used to sign is different but related to the key used for the verification. Those keys are stored in different encodings: PEM and DER. But the one we will be using is the last one.
 
 ## Generate RSA keys.
-The minimum length for RSA private keys is 2048bits and are expected in [PKCS#1](https://tools.ietf.org/html/rfc3447) DER format.
+The minimum length for RSA private keys is 2048 bits and are expected in [PKCS#1](https://tools.ietf.org/html/rfc3447) DER format.
 
 ```openssl genrsa -out key.pem 2048```
 
-Then we extract the public key
+The problem is that the extracting the Public Key within this way generates a PKIX Public Key instead of a PKCS#1 one that is required.
+
 ```openssl rsa -pubout -in key.pem -out pub.pem```
+
+So in order to do so you can use a script that takes the private key generated before and creates two DER files, that matches with the given key and its associated public key both in ASN.1 PKCS#1 DER format.
+
+_Disclaimer: This makes use of openssl and openssh_
 
 ## Generate EC keys.
 `openssl ecparam -list_curves` will display all the curve names available. Nevertheless, the standard makes use only of three of them wich are
